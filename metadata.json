@@ -1,0 +1,6 @@
+{
+  "name": "Tech Empire Tycoon",
+  "description": "PC, Phone, Console, and Laptop Builder Simulator is a deep tycoon and simulation game where you build devices, run a workshop, manage staff, bid on contracts, set marketing campaigns, and compete with market rivals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
